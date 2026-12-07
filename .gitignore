@@ -1,0 +1,6 @@
+target/
+.idea/
+*.iml
+capturas/
+test_and_render.py
+documentacion_pregunta1.md
